@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= content_for(:title) || "Techblog" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body>
+  <body><div id="top"><h1>welcome </h1></div>
+
+
+  <div id="navcontainer">
+  <ul id="navlist">
+  <li><a href="/articles">Home</a></li>
+  <li id="active"><a href="#" id="current">About</a></li>
+  <li><a href="#">Contact</a></li>
+  <li><a href="#">Links</a></li>
+  
+  </ul>
+  </div>
+  <div id="main">
+  
+  <!-- start of sub menu { -->
+  <div id="navcontainer2">
+  <ul id="navlist2">
+  <li id="active2"><a href="http://www.internetsplash.com/" id="current2">Internet Splash</a></li>
+  <li><a href="http://arcade.klikgamers.co.uk/">Free Flash Arcade</a></li>
+  <li><a href="http://cheats.klikgamers.co.uk/">PC Cheats</a></li>
+  <li><a href="http://d3q.org/">Movies</a></li>
+  <li><a href="http://urpk.com/">Ford Mustang</a></li>
+  </ul>
+  </div>
+  <!-- } end of sub menu -->
+  
+  
+  <%= yield %>
+
+   </br>
+   </br>
+
+
+  <div id="footer">
+  Design by <a href="http://www.internetsplash.com/" title="Web Design in Canterbury Kent UK">Ashley Baker</a> | Content Copyright &copy; 2006 YOUR COMPANY
+  </div>
+  </div>
+
+
+    
+  </body>
+</html>
